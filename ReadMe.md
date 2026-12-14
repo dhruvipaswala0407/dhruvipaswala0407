@@ -50,6 +50,22 @@
 
 ---
 
+---
+
+<!-- Featured Projects Grid -->
+<div align="center">
+  <h2>🚀 Selected Works</h2>
+</div>
+
+| Project | Overview | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **📇 Digital Contact Book** | Full CRUD contact management system with real-time search, sorting & local persistence. | `JavaScript` `HTML5` `CSS3` | [Source Code](https://github.com/dhruvipaswala0407/contact-APP) |
+| **🎬 CineQuiz** | Interactive trivia engine with dynamic state handling and score tracking. | `JavaScript` `Bootstrap` | [Source Code](https://github.com/dhruvipaswala0407/QUIZ) |
+| **💼 Developer Portfolio** | Minimalist dark-themed showcase highlighting software projects and engineering skills. | `JavaScript` `HTML5` `CSS3` | [Live Demo](https://dhruvipaswala0407.github.io/Portfolio/) |
+| **🌿 GreenNest** | Responsive layout architecture built with modern CSS Flexbox principles. | `HTML5` `CSS3` | [Repository](https://github.com/dhruvipaswala0407) |
+
+---
+
 <!-- GitHub Analytics Section -->
 <div align="center">
   <h2>📊 GitHub Analytics</h2>
