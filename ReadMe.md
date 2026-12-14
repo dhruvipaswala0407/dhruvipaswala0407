@@ -77,7 +77,7 @@
 
   <!-- Activity Graph -->
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvipaswala0407&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+    <img src="https://raw.githubusercontent.com/dhruvipaswala0407/dhruvipaswala0407/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
   </p>
 </div>
 
