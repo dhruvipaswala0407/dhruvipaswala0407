@@ -7,7 +7,7 @@
 <div align="center">
   <h1>Hey there, I'm Dhruvi 👋</h1>
   <a href="https://github.com/dhruvipaswala0407">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Frontend+Web+Developer;B.Sc.+IT+Student+at+Vidhyadeep+University;JavaScript+Enthusiast;Building+Clean+%26+Responsive+Web+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Frontend+Web+Developer;B.Sc.+IT+Student+at+Vidhyadeep+University;JavaScript+Enthusiast;Building+Clean+%26+Responsive+Web+Apps" alt="Typing SVG" />
   </a>
 </div>
 
