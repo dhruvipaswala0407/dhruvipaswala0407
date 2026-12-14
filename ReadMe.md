@@ -1,6 +1,6 @@
 <!-- Top Capsule Render Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=200&section=header&text=Dhruvi%20Paswala&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20B.Sc.%20IT%20Student&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=200&section=header&text=Dhruvi%20Paswala&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Sc.%20IT%20Student&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 </div>
 
 <!-- Greeting & Typing SVG -->
